@@ -2,7 +2,7 @@
   <a href="https://github.com/clash-latest/Clash">
     <img width="120" height="120" alt="Clash" src="https://github.com/user-attachments/assets/89eb8f22-a41f-464c-8032-b63848df9155" />
   </a>
-  <h1>Clash 最新客户端：按设备说话</h1>
+  <h1>Clash Verge Rev / Clash Meta：最新客户端按设备选</h1>
   <p>Win / Mac / Android / iOS · 维护中的往前放，停更的折到后头</p>
 </div>
 
