@@ -1,11 +1,11 @@
-# Clash Meta for Android 最新版下载 | 安卓 Meta（桌面搭档 Verge Rev）
+# Clash Meta for Android 最新版下载 | 安卓 Meta（桌面搭档 Clash Verge Rev）
 
 <img alt="Clash Meta for Android 最新版 Mihomo" src="https://github.com/user-attachments/assets/e30393b8-6f50-4edd-96f9-421c0e1e28fe" />
 
 ## 这页解决什么
 
 安卓要继续用 Clash 生态，装 **Clash Meta for Android（CMFA）**。  
-电脑请用本站主推 **[Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)**——同一机场订阅通常两端都能导入。
+电脑优先使用 **[Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)**——同一机场订阅通常两端都能导入。
 
 ### 能力速览
 
@@ -39,7 +39,7 @@
 
 - 首次启动会申请 VPN 权限，需允许  
 - 模式优先规则；全局费流量  
-- 与 Verge Rev 共用订阅时，改机场套餐后两端都要更新一次  
+- 与 Clash Verge Rev 共用订阅时，改机场套餐后两端都要更新一次  
 
 ## 安卓可测的订阅源
 
@@ -69,7 +69,7 @@
 ## 相关阅读
 
 - [Clash for Android 停更对照](https://github.com/clash-latest/Clash/wiki/Clash-for-Android)
-- [Clash Verge Rev 桌面主推](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash Verge Rev（桌面推荐）](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
 - [ClashBox / 鸿蒙备选见 Home 表](https://github.com/clash-latest/Clash/wiki/Home)
 - [v2rayNG 双栈安卓](https://github.com/clash-latest/Clash/wiki/v2rayNG)
 

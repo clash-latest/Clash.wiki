@@ -4,7 +4,7 @@
 
 ## CFA vs 现在该装什么
 
-| | Clash for Android | Clash Meta for Android | 桌面（本站） |
+| | Clash for Android | Clash Meta for Android | 桌面 |
 |---|---|---|---|
 | 维护 | 停更 | 维护中 | **Clash Verge Rev** |
 | 内核 | 旧 Clash | Mihomo / Meta | Mihomo 系 GUI |
@@ -38,7 +38,7 @@
 
 ## 换客户端前可先确认的订阅
 
-勾选你正在用的服务，链接在 CMFA / Verge Rev 通用：
+勾选你正在用的服务，链接在 CMFA / Clash Verge Rev 通用：
 
 - [ ] **扬帆云**：年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 — [链接](https://clash-latest-github.affout.com/yangfanyun/)
 - [ ] **疾风云**：更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 — [链接](https://clash-latest-github.affout.com/jfcloud/)

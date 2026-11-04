@@ -5,7 +5,7 @@
 ## 定位
 
 Bettbox 走「多协议通用客户端」路线（常见如 VLESS / Trojan / Hysteria2 / TUIC 等），强调低占用与测速。  
-**Clash YAML 面板党请仍以 [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) 为主**；协议更杂、或机场主推非 Clash 配置时，再试 Bettbox。
+**Clash YAML 面板党请仍以 [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) 为主**；协议更杂、或机场主要提供非 Clash 配置时，再试 Bettbox。
 
 ![Bettbox 主界面](https://github.com/user-attachments/assets/e4f3b424-b82f-4a15-a87f-24c47dba7c08)
 
@@ -15,7 +15,7 @@ Bettbox 走「多协议通用客户端」路线（常见如 VLESS / Trojan / Hys
 |---|---|---|
 | 配置形态 | 视机场（多协议） | Clash / Mihomo YAML 生态 |
 | 平台 | Win / Mac / Linux / Android | 桌面三端 |
-| 本站角色 | 最新备选 | **最新主推** |
+| 角色 | 多协议备选 | **桌面优先推荐** |
 
 ## 下载
 
@@ -65,7 +65,7 @@ Bettbox 走「多协议通用客户端」路线（常见如 VLESS / Trojan / Hys
 
 ## 相关阅读
 
-- [Clash Verge Rev 主推](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
 - [Karing（sing-box 向）](https://github.com/clash-latest/Clash/wiki/Karing)
 - [FlClash](https://github.com/clash-latest/Clash/wiki/FlClash)
 

@@ -4,13 +4,13 @@
 
 ## 平台矩阵
 
-| 平台 | Clash Mi | 本站其它推荐 |
+| 平台 | Clash Mi | 其它推荐 |
 |---|---|---|
 | iOS / Apple TV | ✅ 强项 | — |
 | Android | ✅ | CMFA / FlClash |
 | Windows / macOS / Linux | ✅ | **优先 Clash Verge Rev** |
 
-内核同属 Mihomo 一脉，目标是「多端一致」。桌面若只装一个，clash-latest 仍建议 Verge Rev；**缺 iOS 时再上 Clash Mi**。
+内核同属 Mihomo 一脉，目标是「多端一致」。桌面若只装一个，仍建议优先使用 **Clash Verge Rev**；**缺 iOS 时再上 Clash Mi**。
 
 ![Clash Mi 界面](https://github.com/user-attachments/assets/fa426bac-0220-47f5-9f81-f88e3da9c6ff)
 
@@ -33,8 +33,8 @@
 
 ### FAQ
 
-- **和 Verge Rev 订阅能否共用？** 多数 Clash/Meta 订阅可以；以机场面板为准。  
-- **只做 iOS？** 可以只装 Mi，电脑另装 Verge Rev。  
+- **和 Clash Verge Rev 订阅能否共用？** 多数 Clash/Meta 订阅可以；以机场面板为准。  
+- **只做 iOS？** 可以只装 Mi，电脑另装 Clash Verge Rev。  
 
 ## 订阅示例（iOS / 桌面通用向）
 

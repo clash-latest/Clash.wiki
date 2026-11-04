@@ -2,7 +2,7 @@
 
 <img alt="Clash Verge Rev 最新版下载 clash-verge-rev" src="https://github.com/user-attachments/assets/bb859440-dd78-47a7-b603-00aa2c524948" />
 
-> **本站（clash-latest）默认桌面客户端。** Semrush 侧 `Clash Verge Rev` / `clash-verge-rev` 是本仓主攻词；旧 Clash Verge、Clash for Windows 用户优先迁到这里。
+> **推荐的桌面客户端。** 若你还在用已停更的 Clash Verge 或 Clash for Windows，建议迁移到 **Clash Verge Rev**（本页）。
 
 ## 30 秒结论
 
@@ -56,11 +56,11 @@
 
 ## 常见问题
 
-**Q：和旧版 Clash Verge 有什么关系？**  
-A：Verge Rev 是停更后的社区继任者；配置思路接近，建议直接换新装而不是死磕旧安装包。
+**Q：和 Clash Verge 有什么关系？**  
+A：Clash Verge Rev 是停更后的社区继任者；配置思路接近，建议直接换新装而不是死磕旧安装包。
 
 **Q：CFW 的订阅还能用吗？**  
-A：多数机场 Clash 订阅可直接贴进 Verge Rev；若失败再让机场重签 Mihomo/Meta 订阅。
+A：多数机场 Clash 订阅可直接贴进 Clash Verge Rev；若失败再让机场重签 Mihomo/Meta 订阅。
 
 **Q：全局模式很慢？**  
 A：全局会把国内站也送进代理。没有特殊需求保持规则模式。
@@ -88,4 +88,4 @@ A：全局会把国内站也送进代理。没有特殊需求保持规则模式�
 
 - [Clash Verge Rev](https://clashvergerev.org/?utm_source=github&utm_medium=clash-latest)
 
-*clash-latest · Clash Verge Rev 主推页*
+*Clash Verge Rev 使用说明*

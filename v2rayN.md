@@ -1,11 +1,11 @@
-# v2rayN 最新版下载 | Windows 双栈对照（Clash 主推 Verge Rev）
+# v2rayN 最新版下载 | Windows 双栈对照（Clash 推荐 Clash Verge Rev）
 
 <img alt="v2rayN 最新版 Windows" src="https://github.com/user-attachments/assets/e395ab98-6a9a-4dac-9ef1-0ded52e793d3" />
 
 ## 为什么本 Wiki 也写 v2rayN？
 
-v2rayN 搜索量很高，但是 **Xray / sing-box / Mihomo 多内核 Windows 客户端**，不是 Clash Verge Rev 替代教程本身。  
-**Clash 桌面最新主推仍是 Verge Rev**；你若同时用 V2Ray 生态，再保留 v2rayN。
+v2rayN 是 **Xray / sing-box / Mihomo 多内核** 的 Windows 客户端，和 Clash 系不是同一条产品线。  
+若你主要用 Clash 配置，桌面优先看 **Clash Verge Rev**；同时使用 V2Ray/Xray 生态时，再保留 v2rayN。
 
 ![v2rayN 主界面](https://github.com/user-attachments/assets/296fbc06-5ab2-47ea-98c8-0e94da672a85)
 
@@ -28,7 +28,7 @@ v2rayN 搜索量很高，但是 **Xray / sing-box / Mihomo 多内核 Windows 客
    ![v2rayN 代理](https://github.com/user-attachments/assets/c0500b08-e7bf-44d9-901a-21668312b2c6)
    ![v2rayN 其它](https://github.com/user-attachments/assets/988c9b4d-d218-433a-a624-41a96ecd5342)
 
-### 和 Verge Rev 同时开？
+### 和 Clash Verge Rev 同时开？
 
 同一 Windows 用户会话里只开一个系统代理出口，避免打架。
 

@@ -5,20 +5,20 @@
 ## 状态说明（请先读）
 
 Clash Verge 曾是 Tauri + Vue 3 的热门桌面壳，但**上游已停更**。继续使用旧包可能导致新协议节点不可用。  
-**clash-latest 的现行推荐：[https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)。**
+**现行推荐：[Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)。**
 
 下面内容只作「历史界面对照 + 备份入口」，方便你把订阅迁走。
 
 ## 迁移路径
 
 ```
-旧 Clash Verge ──复制订阅 URL──► 新装 Clash Verge Rev
+Clash Verge ──复制订阅 URL──► 新装 Clash Verge Rev
                  └─或导出本地 YAML─┘
 ```
 
 1. 在旧版里找到订阅 URL / 本地配置  
-2. 卸载或停用旧 Verge（避免双开抢系统代理）  
-3. 安装 Verge Rev，按[主推教程](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)导入  
+2. 卸载或停用 Clash Verge（避免双开抢系统代理）  
+3. 安装 Clash Verge Rev，按[安装教程](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)导入  
 
 ## 备份下载（不建议长期使用）
 
@@ -64,4 +64,4 @@ Clash Verge 曾是 Tauri + Vue 3 的热门桌面壳，但**上游已停更**。�
 
 - [Clash Verge](https://clashverge.org/?utm_source=github&utm_medium=clash-latest)
 
-*归档页 · 请优先 Verge Rev*
+*归档页 · 请优先 Clash Verge Rev*

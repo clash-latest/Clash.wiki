@@ -5,7 +5,7 @@
 ## 名字消歧义
 
 网上「Sparkle」重名很多。**本页特指 Mihomo 内核网络代理客户端**（GitHub：`xishang0128/sparkle`），不是设计工具或其它同名软件。  
-桌面 Clash 文档主线仍是 **Clash Verge Rev**；Sparkle 适合想尝试免服务 TUN、Sub-Store、WebDAV 备份的用户。
+桌面若只选一个 Clash 客户端，仍建议 **Clash Verge Rev**；Sparkle 适合想尝试免服务 TUN、Sub-Store、WebDAV 备份的用户。
 
 ![Sparkle 主界面](https://github.com/user-attachments/assets/41cd38f9-c306-4faf-b3f0-21d04886ff6f)
 

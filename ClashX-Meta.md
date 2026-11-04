@@ -7,7 +7,7 @@
 ```
 需要 macOS 代理？
  ├─ 要菜单栏极简 ──► ClashX Meta（本页）
- └─ 要完整设置面板 ──► Clash Verge Rev（本站主推）
+ └─ 要完整设置面板 ──► Clash Verge Rev（优先推荐）
 ```
 
 ClashX Meta = Mihomo 内核 + ClashX 风格菜单栏，补上原版 ClashX 的协议短板。
@@ -31,7 +31,7 @@ ClashX Meta = Mihomo 内核 + ClashX 风格菜单栏，补上原版 ClashX 的�
 ![ClashX Meta 流程 6](https://github.com/user-attachments/assets/4bdf32a7-7617-4c0f-a8ce-dc3070c5fe5b)
 ![ClashX Meta 流程 7](https://github.com/user-attachments/assets/ca6f349a-bb24-482a-9d0e-0c46f1eb099c)
 
-**提示：** 与 Verge Rev 不要同时开启两套系统代理；公司电脑若只允许菜单栏常驻，选本页即可。
+**提示：** 与 Clash Verge Rev 不要同时开启两套系统代理；若只想菜单栏常驻，选本页即可。
 
 ## 菜单栏客户端可用的订阅
 

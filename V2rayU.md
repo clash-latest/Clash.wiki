@@ -17,13 +17,13 @@ macOS 若走 Clash：**菜单栏用 ClashX Meta，完整面板用 Clash Verge Re
 
 1. 从机场复制 V2Ray/Xray 订阅或节点  
 2. 在 V2rayU 菜单栏导入并选节点  
-3. 打开系统代理；勿与 ClashX Meta / Verge Rev 同时抢代理  
+3. 打开系统代理；勿与 ClashX Meta / Clash Verge Rev 同时抢代理  
 
 （本页历史素材较少，故以文字说明为主。）
 
 ## 商家入口（请确认提供 V 系订阅）
 
-需要 Clash 链时改去 Verge Rev / ClashX Meta 页面：
+需要 Clash 订阅时改去 Clash Verge Rev / ClashX Meta 页面：
 
 1. **扬帆云** — 年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 · [去看看](https://clash-latest-github.affout.com/yangfanyun/)
 2. **疾风云** — 更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 · [去看看](https://clash-latest-github.affout.com/jfcloud/)

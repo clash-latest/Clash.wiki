@@ -1,4 +1,4 @@
-# ClashX 下载备份 | macOS 停更 → ClashX Meta / Verge Rev
+# ClashX 下载备份 | macOS 停更 → ClashX Meta / Clash Verge Rev
 
 <img alt="ClashX 备份 macOS 停更" src="https://github.com/user-attachments/assets/cace2a73-188d-443d-9641-89cf9481a0ab" />
 
@@ -9,7 +9,7 @@ ClashX 菜单栏体验经典，但**已停更**。
 | 你想要 | 去哪 |
 |---|---|
 | 继续菜单栏 + 新协议 | **[ClashX Meta](https://github.com/clash-latest/Clash/wiki/ClashX-Meta)** |
-| 完整桌面窗口 + 本站最新文档 | **[Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)** |
+| 完整桌面设置面板 | **[Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)** |
 
 ![ClashX 历史界面](https://github.com/user-attachments/assets/477f3fbe-f87f-4270-933d-21931158f70c)
 
@@ -31,7 +31,7 @@ ClashX 菜单栏体验经典，但**已停更**。
 
 ## 迁走后仍可用的订阅
 
-Meta / Verge Rev 都能吃的 Clash 订阅示例：
+ClashX Meta / Clash Verge Rev 都能使用的 Clash 订阅示例：
 
 1. **扬帆云** — 年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 · [去看看](https://clash-latest-github.affout.com/yangfanyun/)
 2. **疾风云** — 更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 · [去看看](https://clash-latest-github.affout.com/jfcloud/)

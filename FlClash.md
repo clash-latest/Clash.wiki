@@ -2,11 +2,11 @@
 
 <img alt="FlClash 最新版下载 跨平台" src="https://github.com/user-attachments/assets/c5f9dd11-f6ab-4dda-a136-701f61df49c9" />
 
-## 什么时候选 FlClash，而不是 Verge Rev？
+## 什么时候选 FlClash，而不是 Clash Verge Rev？
 
 | 诉求 | 更合适 |
 |---|---|
-| 桌面功能最全、本站默认 | **Clash Verge Rev** |
+| 桌面功能最全、优先推荐 | **Clash Verge Rev** |
 | Material Design 3、Win/Mac/Linux/**Android 同一套 UI** | **FlClash** |
 | 只要 mac 菜单栏 | ClashX Meta |
 
@@ -37,9 +37,9 @@ FlClash 基于 Flutter，视觉统一、手感偏「现代应用」。
 
 ![FlClash 启用代理](https://github.com/user-attachments/assets/ab4aa7f6-a8d3-4970-a631-de903f244fbc)
 
-## 与 Verge Rev 共存？
+## 与 Clash Verge Rev 共存？
 
-可以两台设备分别装；同一台桌面不建议同时开两个系统代理。家庭里「电脑 Verge Rev + 手机 FlClash/CMFA」是常见组合。
+可以两台设备分别装；同一台桌面不建议同时开两个系统代理。家庭里「电脑 Clash Verge Rev + 手机 FlClash/CMFA」是常见组合。
 
 ## FlClash 可直接吃的 Clash 订阅
 
@@ -54,7 +54,7 @@ FlClash 基于 Flutter，视觉统一、手感偏「现代应用」。
 
 ## 相关阅读
 
-- [Clash Verge Rev（桌面默认）](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash Verge Rev（桌面推荐）](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
 - [Clash Meta for Android](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android)
 - [Bettbox 多协议备选](https://github.com/clash-latest/Clash/wiki/Bettbox)
 

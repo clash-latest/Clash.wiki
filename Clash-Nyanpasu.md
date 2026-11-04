@@ -1,10 +1,10 @@
-# Clash Nyanpasu 最新版下载 | 轻量 Tauri（近 Verge 一脉）
+# Clash Nyanpasu 最新版下载 | 轻量 Tauri（近 Clash Verge 一脉）
 
 <img alt="Clash Nyanpasu 最新版 Tauri" src="https://github.com/user-attachments/assets/12b4836b-8c51-4db0-9455-7836d8b84c07" />
 
 ## 和 Clash Verge Rev 怎么选？
 
-两者都是桌面 Clash GUI，都偏新。**本站默认文档与 SEO 主词落在 Verge Rev**；如果你更喜欢 Nyanpasu 的界面节奏 / 内核调度，用它完全没问题——不要两个一起抢系统代理即可。
+两者都是较新的桌面 Clash 客户端。如果你更想要功能更全、说明更完整的桌面方案，优先选 **Clash Verge Rev**；若更喜欢 Nyanpasu 的界面节奏或内核调度，用它也完全没问题——同一台电脑不要同时开两个系统代理即可。
 
 ![Nyanpasu 主界面](https://github.com/user-attachments/assets/34a723ef-1fdd-488b-8ad0-12714c01065e)
 
@@ -26,7 +26,7 @@
 
 ### Tips
 
-- 从旧 Verge 迁来：先复制订阅，再装 Nyanpasu 或 Verge Rev 二选一  
+- 从 Clash Verge 迁来：先复制订阅，再装 Nyanpasu 或 Clash Verge Rev 二选一  
 - 规则模式同样是省流量默认项  
 
 ## 导入前确认订阅
@@ -42,7 +42,7 @@
 
 ## 相关阅读
 
-- [Clash Verge Rev（默认主推）](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash Verge Rev（桌面推荐）](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
 - [Clash Verge 停更](https://github.com/clash-latest/Clash/wiki/Clash-Verge)
 - [FlClash](https://github.com/clash-latest/Clash/wiki/FlClash)
 

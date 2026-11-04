@@ -1,15 +1,15 @@
-# Karing 最新版下载 | sing-box 全平台（可与 Verge Rev 并存）
+# Karing 最新版下载 | sing-box 全平台（可与 Clash Verge Rev 并存）
 
 <img alt="Karing 最新版 sing-box" src="https://github.com/user-attachments/assets/9fbc8e68-2256-4c96-ab3e-a584f0839f93" />
 
 ## 双栈说明
 
-| 栈 | 客户端 | 本站态度 |
+| 栈 | 客户端 | 说明 |
 |---|---|---|
-| Clash / Mihomo | **Clash Verge Rev** | 文档与关键词主线 |
+| Clash / Mihomo | **Clash Verge Rev** | 本 Wiki 优先推荐的桌面方案 |
 | sing-box | **Karing** | 并行；机场给 sing-box/通用订阅时用 |
 
-Karing 覆盖移动、桌面与 Apple TV，偏自动化分流。不必强行二选一：笔记本 Verge Rev、电视 Karing 很常见。
+Karing 覆盖移动、桌面与 Apple TV，偏自动化分流。不必强行二选一：笔记本 Clash Verge Rev、电视 Karing 很常见。
 
 ![Karing 界面](https://github.com/user-attachments/assets/2c23b756-79f1-4892-a22e-1f3326aaed33)
 
