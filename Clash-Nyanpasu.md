@@ -1,113 +1,54 @@
-# Clash Nyanpasu 官网资源最新版下载(2026最新)
+# Clash Nyanpasu 最新版下载 | 轻量 Tauri（近 Verge 一脉）
 
-<img alt="Clash Nyanpasu 官网资源最新版下载" src="https://github.com/user-attachments/assets/12b4836b-8c51-4db0-9455-7836d8b84c07" />
+<img alt="Clash Nyanpasu 最新版 Tauri" src="https://github.com/user-attachments/assets/12b4836b-8c51-4db0-9455-7836d8b84c07" />
 
-## 软件简介
+## 和 Clash Verge Rev 怎么选？
 
-Clash Nyanpasu 是一款基于 Tauri 框架开发的开源图形化客户端，旨在为 Windows、macOS 和 Linux 用户提供更轻量、更快速的 Clash 体验。作为 Clash 社区中极具活力的后起之秀，它不仅继承了 Clash Verge 的简洁交互，更实现了对内核性能的深度重构（如集成 React 19 以优化 UI 响应）。
+两者都是桌面 Clash GUI，都偏新。**本站默认文档与 SEO 主词落在 Verge Rev**；如果你更喜欢 Nyanpasu 的界面节奏 / 内核调度，用它完全没问题——不要两个一起抢系统代理即可。
 
-## 软件界面
+![Nyanpasu 主界面](https://github.com/user-attachments/assets/34a723ef-1fdd-488b-8ad0-12714c01065e)
 
-![Clash Nyanpasu 主界面](https://github.com/user-attachments/assets/34a723ef-1fdd-488b-8ad0-12714c01065e)
-
-## 官网下载
+## 获取
 
 - [Clash Nyanpasu GitHub 下载](https://github.com/LibNyanpasu/clash-nyanpasu/releases)
 - [Clash Nyanpasu 官网下载](https://clashnyanpasu.org/clash-nyanpasu-download/)
 
-## 订阅节点
+## 快速开始
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+1. 导入远程或本地配置  
+   ![Nyanpasu 导入](https://github.com/user-attachments/assets/b3fe5146-db77-493e-b143-efb28100b0f4)
+2. 启用配置  
+   ![Nyanpasu 启用配置](https://github.com/user-attachments/assets/0615c41f-ec2d-498d-be4c-23ffcdaa1f9d)
+3. 选择节点  
+   ![Nyanpasu 节点](https://github.com/user-attachments/assets/d8db66e6-6ce7-47ec-ba49-50a380928c44)
+4. 打开系统代理  
+   ![Nyanpasu 系统代理](https://github.com/user-attachments/assets/dc585c30-fc33-4743-971e-d96e54bdbc16)
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+### Tips
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+- 从旧 Verge 迁来：先复制订阅，再装 Nyanpasu 或 Verge Rev 二选一  
+- 规则模式同样是省流量默认项  
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+## 导入前确认订阅
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+轻量客户端同样依赖机场提供的 Clash 链：
 
-## 订阅设置
+- [ ] **扬帆云**：年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 — [链接](https://clash-latest-github.affout.com/yangfanyun/)
+- [ ] **疾风云**：更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 — [链接](https://clash-latest-github.affout.com/jfcloud/)
+- [ ] **大哥云**：老牌中转路线；国内接入体验口碑较好，适合长期挂机 — [链接](https://clash-latest-github.affout.com/dageyun/)
+- [ ] **龙猫云**：偏高品质专线；预算宽松、要稳解锁时考虑 — [链接](https://clash-latest-github.affout.com/totorocloud/)
+- [ ] **肥猫云**：带宽与设备数相对宽松；4K 高峰更吃香 — [链接](https://clash-latest-github.affout.com/fatcatcloud/)
 
-### 添加配置文件
 
-添加配置文件一般有如下两种方式：
+## 相关阅读
 
-- Remote Profile 远程订阅地址
-- Local Profile 本地配置文件
+- [Clash Verge Rev（默认主推）](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash Verge 停更](https://github.com/clash-latest/Clash/wiki/Clash-Verge)
+- [FlClash](https://github.com/clash-latest/Clash/wiki/FlClash)
 
-一般情况下，远程订阅地址（URL导入）及本地配置文件（本地文件拖拽导入）都由机场节点服务商提供。
 
-#### 远程订阅地址
-
-远程订阅地址即通过 URL 链接导入，一般的服务商都会直接提供Clash节点地址，直接复制服务商提供的节点订阅地址即可。
-
-然后点击界面左侧菜单 配置，在顶部输入框填入刚才复制的 URL 连接地址并点击 下载图标 即可，下载完成后点击对应的配置文件即可添加配置文件，如下图所示。
-
-![Clash Nyanpasu 远程订阅地址](https://github.com/user-attachments/assets/b3fe5146-db77-493e-b143-efb28100b0f4)
-
-#### 成功导入配置文件
-
-无论是远程配置文件方式导入节点还是本地配置文件方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
-
-![Clash Nyanpasu 成功导入配置文件](https://github.com/user-attachments/assets/0615c41f-ec2d-498d-be4c-23ffcdaa1f9d)
-
-#### 选择代理节点
-
-在添加完订阅地址之后，需要选择一个代理节点使用，点击软件主界面左侧的 代理 选项卡，软件右上角代理规则处默认保持 规则 即可，代理模式主要有以下三种：
-
-- 规则：所有请求根据配置文件规则进行分流
-- 全局：所有请求直接发往代理服务器
-- 直连：所有请求直接发往目的地，即不使用代理
-
-全局模式可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则模式的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择 规则 即可。
-
-然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示。
-
-![Clash Nyanpasu 选择代理节点](https://github.com/user-attachments/assets/d8db66e6-6ce7-47ec-ba49-50a380928c44)
-
-上图中界面右小角的图标为延迟测试，在出来的结果当中，数字越小则表明速度越快。
-
-### 启用代理
-
-启用系统代理，需要点击界面左侧菜单 概览 选项卡，找到 代理接管状态 并单击 系统代理 即可，开启状态下代理接管状态字样旁边会出现 Success 字样，如下图所示。
-
-![Clash Nyanpasu 启用代理](https://github.com/user-attachments/assets/dc585c30-fc33-4743-971e-d96e54bdbc16)
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [Clash Nyanpasu](https://clashnyanpasu.org/?utm_source=github&utm_medium=clash-latest)
 
-*Clash Nyanpasu 官网资源最新版下载*
+*Nyanpasu · 轻量桌面备选*

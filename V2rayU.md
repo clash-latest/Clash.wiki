@@ -1,67 +1,46 @@
-# V2rayU 官网资源最新版下载(2026最新)
+# V2rayU 最新版下载 | macOS 原生对照
 
-<img alt="V2rayU 官网资源最新版下载" src="https://github.com/user-attachments/assets/1b1ec894-5a6a-4398-a632-f3a3f2578b2d" />
+<img alt="V2rayU 最新版 macOS" src="https://github.com/user-attachments/assets/1b1ec894-5a6a-4398-a632-f3a3f2578b2d" />
 
-## 软件简介
+## 一句话
 
-V2rayU 是一款基于 Swift 语言开发的 macOS 图形化代理客户端。与许多使用 Electron 框架（如 Clash for Windows）的跨平台软件不同，V2rayU 采用了原生开发方式，这使得它在 macOS 上拥有极低的资源占用和极高的响应速度。它完全集成在系统菜单栏中，是追求极致简洁体验的 Mac 用户之首选。
+V2rayU 是 **Swift 原生** macOS 菜单栏客户端，吃 Xray 生态；资源占用通常低于 Electron 壳。  
 
-## 官网下载
+macOS 若走 Clash：**菜单栏用 ClashX Meta，完整面板用 Clash Verge Rev**。本页给仍需要 V2Ray/Xray 的用户。
+
+## 下载
 
 - [V2rayU GitHub 下载](https://github.com/yanue/V2rayU/releases)
 - [V2rayU 官网下载](https://v2rayu.org/v2rayu-download/)
 
-## 订阅节点
+## 使用提示
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+1. 从机场复制 V2Ray/Xray 订阅或节点  
+2. 在 V2rayU 菜单栏导入并选节点  
+3. 打开系统代理；勿与 ClashX Meta / Verge Rev 同时抢代理  
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+（本页历史素材较少，故以文字说明为主。）
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+## 商家入口（请确认提供 V 系订阅）
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+需要 Clash 链时改去 Verge Rev / ClashX Meta 页面：
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+1. **扬帆云** — 年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 · [去看看](https://clash-latest-github.affout.com/yangfanyun/)
+2. **疾风云** — 更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 · [去看看](https://clash-latest-github.affout.com/jfcloud/)
+3. **大哥云** — 老牌中转路线；国内接入体验口碑较好，适合长期挂机 · [去看看](https://clash-latest-github.affout.com/dageyun/)
+4. **龙猫云** — 偏高品质专线；预算宽松、要稳解锁时考虑 · [去看看](https://clash-latest-github.affout.com/totorocloud/)
+5. **肥猫云** — 带宽与设备数相对宽松；4K 高峰更吃香 · [去看看](https://clash-latest-github.affout.com/fatcatcloud/)
 
 
-## 订阅设置
+## 相关阅读
+
+- [ClashX Meta](https://github.com/clash-latest/Clash/wiki/ClashX-Meta)
+- [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [v2rayN](https://github.com/clash-latest/Clash/wiki/v2rayN)
 
 
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [V2rayU](https://v2rayu.org/?utm_source=github&utm_medium=clash-latest)
 
-*V2rayU 官网资源最新版下载*
+*V2rayU · 短页对照*

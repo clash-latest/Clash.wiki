@@ -1,112 +1,77 @@
-# Bettbox 官网资源最新版下载(2026最新)
+# Bettbox 最新版下载 | 多协议客户端（Clash Verge Rev 之外）
 
-<img alt="Bettbox 官网资源最新版下载" src="https://github.com/user-attachments/assets/ab3fe585-bf0e-45b3-b416-3fca6888ec13" />
+<img alt="Bettbox 最新版 多协议" src="https://github.com/user-attachments/assets/ab3fe585-bf0e-45b3-b416-3fca6888ec13" />
 
-## 软件简介
+## 定位
 
-Bettbox 是一款基于新一代高性能内核开发的网络通用代理客户端。软件完美支持 VLESS、Trojan、Hysteria2 及 TUIC 等多种主流加密协议，主打低内存损耗与疾速连接响应。内置智能规则分流、节点自动测速与网络安全防护功能，完美适配多终端环境，是为您提供隐私安全保障与全场景网络加速的智能专家。
-
-## 软件界面
+Bettbox 走「多协议通用客户端」路线（常见如 VLESS / Trojan / Hysteria2 / TUIC 等），强调低占用与测速。  
+**Clash YAML 面板党请仍以 [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) 为主**；协议更杂、或机场主推非 Clash 配置时，再试 Bettbox。
 
 ![Bettbox 主界面](https://github.com/user-attachments/assets/e4f3b424-b82f-4a15-a87f-24c47dba7c08)
 
-## 官网下载
+### 协议 / 能力备忘
+
+| 方向 | Bettbox | Clash Verge Rev |
+|---|---|---|
+| 配置形态 | 视机场（多协议） | Clash / Mihomo YAML 生态 |
+| 平台 | Win / Mac / Linux / Android | 桌面三端 |
+| 本站角色 | 最新备选 | **最新主推** |
+
+## 下载
 
 - [Bettbox GitHub 下载](https://github.com/appshubcc/Bettbox/releases)
 - [Bettbox 官网下载](https://getbettbox.org/bettbox-download/)
 
-## 订阅节点
+## 配方：五步导入
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+1. 左侧进 **配置** → 右下角 **添加配置**  
+   ![Bettbox 添加配置](https://github.com/user-attachments/assets/1ae08fcc-3f6c-493f-9597-76506e0c83a9)
+2. 选 **URL 获取配置**  
+   ![Bettbox URL 获取](https://github.com/user-attachments/assets/48a7c0a0-53a7-4c8c-97dc-fc132af1423d)
+3. 填名称、粘贴订阅、可勾选自动更新 → 保存  
+   ![Bettbox 保存 URL 配置](https://github.com/user-attachments/assets/134799b3-70c1-4458-beeb-5f4740be11db)
+4. 点选配置启用  
+   ![Bettbox 启用配置](https://github.com/user-attachments/assets/5f84ab46-a625-4c56-b8bc-9e7b3c5b24b3)
+5. **代理** 里测延迟并点选节点；回 **首页** 开系统代理，出站用规则  
+   ![Bettbox 选节点](https://github.com/user-attachments/assets/99c33181-37c7-46c8-af64-a0345be25fb0)  
+   ![Bettbox 开系统代理](https://github.com/user-attachments/assets/b3d790da-7ce6-47e7-8633-cc51ecd90ff2)
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+规则 / 全局 / 直连含义与其它客户端类似：日常规则即可。
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+## 多协议用户也可看的服务
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+下列描述侧重「能不能当备用订阅」；具体支持的格式以机场说明为准。
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+### 扬帆云
+年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用
+→ [优惠入口](https://clash-latest-github.affout.com/yangfanyun/)
 
-## 订阅设置
+### 疾风云
+更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好
+→ [优惠入口](https://clash-latest-github.affout.com/jfcloud/)
 
-### 添加配置文件
+### 大哥云
+老牌中转路线；国内接入体验口碑较好，适合长期挂机
+→ [优惠入口](https://clash-latest-github.affout.com/dageyun/)
 
-#### 远程订阅地址
+### 龙猫云
+偏高品质专线；预算宽松、要稳解锁时考虑
+→ [优惠入口](https://clash-latest-github.affout.com/totorocloud/)
 
-在获得节点订阅地址链接之后，点击界面左侧菜单【配置】，点击右下角【添加配置】按钮，如下图所示。
+### 肥猫云
+带宽与设备数相对宽松；4K 高峰更吃香
+→ [优惠入口](https://clash-latest-github.affout.com/fatcatcloud/)
 
-![Bettbox 添加配置](https://github.com/user-attachments/assets/1ae08fcc-3f6c-493f-9597-76506e0c83a9)
 
-然后在右侧滑出的菜单中点击选择【URL 通过URL获取配置文件】如下图所示。
+## 相关阅读
 
-![Bettbox 通过URL获取配置文件](https://github.com/user-attachments/assets/48a7c0a0-53a7-4c8c-97dc-fc132af1423d)
+- [Clash Verge Rev 主推](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Karing（sing-box 向）](https://github.com/clash-latest/Clash/wiki/Karing)
+- [FlClash](https://github.com/clash-latest/Clash/wiki/FlClash)
 
-在弹出的窗口中输入【名称】及粘贴节点订阅地址到【URL】处即可，勾选【自动更新】，最后点击保存，如下图所示。
 
-![Bettbox 从URL导入配置文件](https://github.com/user-attachments/assets/134799b3-70c1-4458-beeb-5f4740be11db)
-
-#### 成功导入节点配置
-
-成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
-
-![Bettbox 成功导入配置文件](https://github.com/user-attachments/assets/5f84ab46-a625-4c56-b8bc-9e7b3c5b24b3)
-
-#### 选择代理节点
-
-在添加完订阅地址之后，需要选择一个代理节点使用，点击软件左侧菜单代理，然后选择任意节点即可，如下图所示，其中最右下角的图标为延迟测试，可以先进行延迟测试，数值越小代表速度越快。
-
-![Bettbox 选择代理节点](https://github.com/user-attachments/assets/99c33181-37c7-46c8-af64-a0345be25fb0)
-
-### 启用代理
-
-启用系统代理，需要点击软件左侧菜单【首页】选项卡，找到系统代理开关，出站模式选择规则即可，最后点击右上角图标开启代理。
-
-![Bettbox 启用代理](https://github.com/user-attachments/assets/b3d790da-7ce6-47e7-8633-cc51ecd90ff2)
-
-#### 出站模式
-
-出站模式主要有以下三种：
-
-- 规则：所有请求根据配置文件规则进行分流
-- 全局：所有请求直接发往代理服务器
-- 直连：所有请求直接发往目的地，即不使用代理
-
-全局模式可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则模式的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择【规则】即可。
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [Bettbox](https://getbettbox.org/?utm_source=github&utm_medium=clash-latest)
 
-*Bettbox 官网资源最新版下载*
+*Bettbox · 备选线*

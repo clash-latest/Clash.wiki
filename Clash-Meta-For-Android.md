@@ -1,127 +1,81 @@
-# Clash Meta For Android 官网资源最新版下载(2026最新)
+# Clash Meta for Android 最新版下载 | 安卓 Meta（桌面搭档 Verge Rev）
 
-<img alt="Clash Meta For Android 官网资源最新版下载" src="https://github.com/user-attachments/assets/e30393b8-6f50-4edd-96f9-421c0e1e28fe" />
+<img alt="Clash Meta for Android 最新版 Mihomo" src="https://github.com/user-attachments/assets/e30393b8-6f50-4edd-96f9-421c0e1e28fe" />
 
-## 软件简介
+## 这页解决什么
 
-Clash Meta for Android (CMFA) 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源代理客户端。它在继承了原版 Clash for Android 优秀交互界面的基础上，彻底解开了内核协议的限制。作为安卓端的主流选择，它完美解决了旧版客户端无法识别新一代加密协议的痛点。
+安卓要继续用 Clash 生态，装 **Clash Meta for Android（CMFA）**。  
+电脑请用本站主推 **[Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)**——同一机场订阅通常两端都能导入。
 
-## 软件界面
+### 能力速览
 
-![Clash Meta For Android 主界面](https://github.com/user-attachments/assets/6820e8bd-e172-471f-a526-4a02cb0b07c6)
+- 内核：Mihomo（原 Clash Meta）  
+- 继承 CFA 操作习惯，协议支持明显更新  
+- 适合：旧 CFA 迁移、要规则分流的安卓机
 
-## 官网下载
+![CMFA 主界面](https://github.com/user-attachments/assets/6820e8bd-e172-471f-a526-4a02cb0b07c6)
 
-- [Clash Meta for Android GitHub 下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
-- [Clash Meta for Android 官网下载](https://clashmetaforandroid.org/clash-meta-for-android-download/)
+## 获取安装包
 
-## 订阅节点
+1. [Clash Meta for Android GitHub 下载](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)  
+2. [Clash Meta for Android 官网下载](https://clashmetaforandroid.org/clash-meta-for-android-download/)  
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+侧载后按系统提示允许安装未知来源（以你 ROM 为准）。
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+## 配置流程（图文）
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+下面截图按「建配置 → 填订阅 → 选节点 → 启动 VPN」排列：
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+![CMFA 配置 1](https://github.com/user-attachments/assets/b3a81607-696b-4486-8a0e-8b09aa83b3f0)
+![CMFA 配置 2](https://github.com/user-attachments/assets/dc30187e-62f3-4007-9c83-4b4c96d4c2f7)
+![CMFA 配置 3](https://github.com/user-attachments/assets/dff0f4f2-273f-4ad6-af49-7b7dd0ea8a83)
+![CMFA 配置 4](https://github.com/user-attachments/assets/92c8664b-0d8a-42c7-8466-616c6160c53e)
+![CMFA 配置 5](https://github.com/user-attachments/assets/282022aa-defe-4f8e-a890-f24d78e73be7)
+![CMFA 配置 6](https://github.com/user-attachments/assets/e080f4f5-f785-4cc6-b0c6-11bc4ecd1215)
+![CMFA 配置 7](https://github.com/user-attachments/assets/f9be25d9-d3f8-4274-b40a-468e93a93580)
+![CMFA 配置 8](https://github.com/user-attachments/assets/46e7c914-9edc-4073-8717-fc62e51529be)
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+### 小提示
 
-## 订阅设置
+- 首次启动会申请 VPN 权限，需允许  
+- 模式优先规则；全局费流量  
+- 与 Verge Rev 共用订阅时，改机场套餐后两端都要更新一次  
 
-软件安装完成后，启动即可进入软件主界面，点击配置进入配置界面，如下图所示。
+## 安卓可测的订阅源
 
-![Clash Meta For Android 配置界面](https://github.com/user-attachments/assets/b3a81607-696b-4486-8a0e-8b09aa83b3f0)
+文案按「手机场景」重写；链接主机仍是 clash-latest 联盟域。
 
-点击软件右上角的 ➕ 键，添加配置文件，图下图所示，有两种添加配置文件的方式。
+### 扬帆云
+年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用
+→ [优惠入口](https://clash-latest-github.affout.com/yangfanyun/)
 
-![Clash Meta For Android 创建配置](https://github.com/user-attachments/assets/dc30187e-62f3-4007-9c83-4b4c96d4c2f7)
+### 疾风云
+更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好
+→ [优惠入口](https://clash-latest-github.affout.com/jfcloud/)
 
-### 添加配置文件
+### 大哥云
+老牌中转路线；国内接入体验口碑较好，适合长期挂机
+→ [优惠入口](https://clash-latest-github.affout.com/dageyun/)
 
-添加配置文件一般有如下两种方式，如上图所示：
+### 龙猫云
+偏高品质专线；预算宽松、要稳解锁时考虑
+→ [优惠入口](https://clash-latest-github.affout.com/totorocloud/)
 
-- 文件：从文件导入，即从配置文件所在文件夹导入
-- URL：从URL导入，即从节点订阅连接获取配置
+### 肥猫云
+带宽与设备数相对宽松；4K 高峰更吃香
+→ [优惠入口](https://clash-latest-github.affout.com/fatcatcloud/)
 
-一般情况下，远程订阅地址（从URL导入）及本地配置文件（从配置文件所在文件夹导入）都由节点服务商提供。
 
-#### 远程订阅地址
+## 相关阅读
 
-远程订阅地址即从 URL 导入，从订阅连接获取配置，这也是目前最流行的方式，如下图所示。
+- [Clash for Android 停更对照](https://github.com/clash-latest/Clash/wiki/Clash-for-Android)
+- [Clash Verge Rev 桌面主推](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [ClashBox / 鸿蒙备选见 Home 表](https://github.com/clash-latest/Clash/wiki/Home)
+- [v2rayNG 双栈安卓](https://github.com/clash-latest/Clash/wiki/v2rayNG)
 
-![Clash Meta For Android 从 URL 导入配置文件](https://github.com/user-attachments/assets/dff0f4f2-273f-4ad6-af49-7b7dd0ea8a83)
 
-#### 本地配置文件
-
-本地配置文件即从文件导入，从配置文件所在文件夹导入，如下图所示。
-
-![Clash Meta For Android 从文件导入配置文件](https://github.com/user-attachments/assets/92c8664b-0d8a-42c7-8466-616c6160c53e)
-
-### 启用代理
-
-在创建完Clash配置文件之后，就可以启动系统代理了，点击软件主界面最上方的已停止按钮启动系统代理，如下图所示。
-
-![Clash Meta For Android 启用代理](https://github.com/user-attachments/assets/282022aa-defe-4f8e-a890-f24d78e73be7)
-
-成功启用系统代理后，如下图所示。
-
-![Clash Meta For Android 成功启用代理](https://github.com/user-attachments/assets/e080f4f5-f785-4cc6-b0c6-11bc4ecd1215)
-
-### 切换代理节点
-
-点击软件主界面的代理，进入Clash节点列表页面，选择合适的节点并选中连接，如下图所示。
-
-![Clash Meta For Android 切换节点](https://github.com/user-attachments/assets/f9be25d9-d3f8-4274-b40a-468e93a93580)
-
-### 切换代理模式
-
-在上图中的代理页面，点击左上角的图标，在弹出的窗口中点击模式，即可切换代理模式，如下图所示。
-
-![Clash Meta For Android 切换代理模式](https://github.com/user-attachments/assets/46e7c914-9edc-4073-8717-fc62e51529be)
-
-Clash代理模式一共有三种，分别是直连模式、全局模式、规则模式、脚本模式。
-
-- 直连模式：所有请求直接发往目的地，即不使用代理
-- 全局模式：所有请求直接发往代理服务器
-- 规则模式：所有请求根据配置文件规则进行分流
-
-全局模式可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则模式的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择 规则模式 即可。
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [Clash Meta for Android](https://clashmetaforandroid.org/?utm_source=github&utm_medium=clash-latest)
 
-*Clash Meta For Android 官网资源最新版下载*
+*CMFA · clash-latest 安卓线*

@@ -1,110 +1,71 @@
-# Clash for Windows 官网资源最新版下载(2026最新)
+# Clash for Windows 下载备份 | 停更后推荐 Clash Verge Rev
 
-<img alt="Clash for Windows 官网资源最新版下载" src="https://github.com/user-attachments/assets/698df2a7-8d05-4b4d-9a20-0bcfc53d0055" />
+<img alt="Clash for Windows 备份 推荐 Clash Verge Rev" src="https://github.com/user-attachments/assets/698df2a7-8d05-4b4d-9a20-0bcfc53d0055" />
 
-## 软件简介
+## 时间线
 
-Clash for Windows（简称 CFW）是一款基于 Electron 框架开发的图形化代理客户端，也是 Clash 核心在 Windows 系统上最流行的 UI 实现。它以强大的可视化配置文件管理、延迟测速以及精美的仪表盘设计，彻底改变了用户在 Windows 上进行网络分流和调试的体验。
+| 阶段 | 说明 |
+|---|---|
+| 流行期 | Electron 图形化 Clash，Windows 用户基数极大 |
+| 现状 | **已停更**；新协议 / 安全补丁跟不上 |
+| 本站建议 | 改用 **Clash Verge Rev**（最新维护桌面） |
 
-## 软件界面
+主界面仅供识别旧安装：
 
-![Clash for Windows 主界面](https://github.com/user-attachments/assets/ceadffd2-0749-435f-b2a5-b27cd4a5293d)
+![Clash for Windows 历史界面](https://github.com/user-attachments/assets/ceadffd2-0749-435f-b2a5-b27cd4a5293d)
 
-## 官网下载
+## 备份包入口
+
+> 仅应急。能迁走就不要继续依赖 CFW。
 
 - [Clash for Windows GitHub 下载](https://clashforwindows.org/clash-for-windows-github/)
 - [Clash for Windows 官网下载](https://clashforwindows.org/clash-for-windows-download/)
 
-## 订阅节点
+## 若你暂时还要用 CFW（最短路径）
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+1. **Profiles** 粘贴订阅 URL → Download  
+   ![CFW 远程订阅](https://github.com/user-attachments/assets/ebeb41f0-c7b2-4f18-b77d-425ede0ecc1a)
+2. 无法 URL 时再 **Import** 本地文件  
+   ![CFW 本地导入](https://github.com/user-attachments/assets/abbf30a5-35a4-4c84-a360-a43cd3ed049d)
+3. Proxies 里选节点；模式优先 Rule（另有 Global / Direct / Script）  
+   ![CFW 选节点](https://github.com/user-attachments/assets/f7a75bfb-085e-447e-86ae-32b1788cbc81)
+4. General → System Proxy 打开（绿灯）  
+   ![CFW 系统代理](https://github.com/user-attachments/assets/e85fc117-bf66-4801-a3b6-746296f737fb)
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+## 迁到 Clash Verge Rev 检查表
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+- [ ] 复制 CFW 里正在用的订阅链接  
+- [ ] 安装 [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)  
+- [ ] 导入同一链接并开启系统代理  
+- [ ] 确认浏览器走规则模式后，卸载 CFW  
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+## 订阅服务备忘（迁 Rev 后继续用）
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+> **扬帆云**：年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用  
+> [续费/购买](https://clash-latest-github.affout.com/yangfanyun/)
 
-## 订阅设置
+> **疾风云**：更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好  
+> [续费/购买](https://clash-latest-github.affout.com/jfcloud/)
 
-### 添加配置文件
+> **大哥云**：老牌中转路线；国内接入体验口碑较好，适合长期挂机  
+> [续费/购买](https://clash-latest-github.affout.com/dageyun/)
 
-添加配置文件一般有如下两种方式：
+> **龙猫云**：偏高品质专线；预算宽松、要稳解锁时考虑  
+> [续费/购买](https://clash-latest-github.affout.com/totorocloud/)
 
-- 远程订阅地址
-- 本地配置文件
+> **肥猫云**：带宽与设备数相对宽松；4K 高峰更吃香  
+> [续费/购买](https://clash-latest-github.affout.com/fatcatcloud/)
 
-一般情况下，远程订阅地址（URL导入）及本地配置文件（本地文件拖拽导入）都由节点服务商提供。
 
-#### 远程订阅地址
+## 相关阅读
 
-远程订阅地址即通过 URL 链接导入，一般的服务商都会直接提供Clash节点地址，直接复制服务商提供的节点订阅地址即可。然后点击界面左侧菜单 配置，在顶部输入框填入刚才复制的 URL 连接地址并点击 下载 即可，下载完成后点击对应的配置文件即可添加配置文件，如下图所示。
+- [Clash Verge Rev 最新教程](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash Verge 停更对照](https://github.com/clash-latest/Clash/wiki/Clash-Verge)
+- [Windows 双栈：v2rayN](https://github.com/clash-latest/Clash/wiki/v2rayN)
 
-![Clash for Windows 远程订阅地址](https://github.com/user-attachments/assets/ebeb41f0-c7b2-4f18-b77d-425ede0ecc1a)
 
-#### 本地配置文件
-
-本地配置文件即通过本地文件拖拽导入，一般为无法通过远程订阅地址导入的情况下使用，可尝试在浏览器中下载配置文件后直接通过拖拽方式导入或点击 Import 导入，如下图所示。
-
-![Clash for Windows 本地配置文件](https://github.com/user-attachments/assets/abbf30a5-35a4-4c84-a360-a43cd3ed049d)
-
-#### 选择代理节点
-
-在添加完订阅地址之后，需要选择一个代理节点使用，点击软件主界面左侧的 代理 选项卡，软件右上角代理规则处默认保持 规则 即可，代理模式主要有以下四种：
-
-- 规则：所有请求根据配置文件规则进行分流
-- 全局：所有请求直接发往代理服务器
-- 直连：所有请求直接发往目的地，即不使用代理
-- 脚本：所有请求根据脚本文件规则进行分流
-
-全局模式可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则模式的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择 规则 即可。
-
-然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示：
-
-![Clash for Windows 选择代理节点](https://github.com/user-attachments/assets/f7a75bfb-085e-447e-86ae-32b1788cbc81)
-
-### 启用代理
-
-启用代理，需要点击界面左侧菜单 主页 选项卡，找到 系统代理 并开启开关即可，开启状态下按钮状态为绿色，如下图所示为开启状态。
-
-![Clash for Windows 启用代理](https://github.com/user-attachments/assets/e85fc117-bf66-4801-a3b6-746296f737fb)
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [Clash for Windows](https://clashforwindows.org/?utm_source=github&utm_medium=clash-latest)
 
-*Clash for Windows 官网资源最新版下载*
+*EOL 备份页 · clash-latest*

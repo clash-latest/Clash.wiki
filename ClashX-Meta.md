@@ -1,110 +1,58 @@
-# ClashX Meta 官网资源最新版下载(2026最新)
+# ClashX Meta 最新版下载 | macOS 菜单栏 Meta
 
-<img alt="ClashX Meta 官网资源最新版下载" src="https://github.com/user-attachments/assets/83ed49e9-6074-4695-8e06-5141f3d44a81" />
+<img alt="ClashX Meta 最新版 macOS Mihomo" src="https://github.com/user-attachments/assets/83ed49e9-6074-4695-8e06-5141f3d44a81" />
 
-## 软件简介
+## 决策树
 
-ClashX Meta 是一款基于开源项目 Mihomo（原 Clash Meta）内核开发的 macOS 图形化代理客户端。它延续了原版 ClashX 简洁、原生的系统菜单栏操作风格，同时打破了原版内核对新兴协议支持的限制。
+```
+需要 macOS 代理？
+ ├─ 要菜单栏极简 ──► ClashX Meta（本页）
+ └─ 要完整设置面板 ──► Clash Verge Rev（本站主推）
+```
 
-## 软件界面
+ClashX Meta = Mihomo 内核 + ClashX 风格菜单栏，补上原版 ClashX 的协议短板。
 
-![ClashX Meta 主界面](https://github.com/user-attachments/assets/9dbe8e9d-2be9-4b4a-9c51-c4bea2a39f30)
+![ClashX Meta 界面](https://github.com/user-attachments/assets/9dbe8e9d-2be9-4b4a-9c51-c4bea2a39f30)
 
-## 官网下载
+## 安装
 
 - [ClashX Meta GitHub 下载](https://github.com/MetaCubeX/ClashX.Meta/releases)
 - [ClashX Meta 官网下载](https://clashxmeta.org/clashx-meta-download/)
 
-## 订阅节点
+## 菜单栏工作流
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+以下截图覆盖配置导入到出站选择：
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+![ClashX Meta 流程 1](https://github.com/user-attachments/assets/9ad2de8e-13a8-4917-a4c1-6cbb44f38983)
+![ClashX Meta 流程 2](https://github.com/user-attachments/assets/bd2e2a81-63cc-47b9-bb2f-d06b671670b9)
+![ClashX Meta 流程 3](https://github.com/user-attachments/assets/014812f2-2c49-4f06-8967-3ad7ace808a4)
+![ClashX Meta 流程 4](https://github.com/user-attachments/assets/271a0b08-3d14-4f7f-873e-46609d1ef3ed)
+![ClashX Meta 流程 5](https://github.com/user-attachments/assets/b64d44f6-cc00-4b85-81b3-e956adef2c03)
+![ClashX Meta 流程 6](https://github.com/user-attachments/assets/4bdf32a7-7617-4c0f-a8ce-dc3070c5fe5b)
+![ClashX Meta 流程 7](https://github.com/user-attachments/assets/ca6f349a-bb24-482a-9d0e-0c46f1eb099c)
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+**提示：** 与 Verge Rev 不要同时开启两套系统代理；公司电脑若只允许菜单栏常驻，选本页即可。
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+## 菜单栏客户端可用的订阅
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+| 服务 | 一句话 | 入口 |
+|---|---|---|
+| 扬帆云 | 年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 | [打开](https://clash-latest-github.affout.com/yangfanyun/) |
+| 疾风云 | 更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 | [打开](https://clash-latest-github.affout.com/jfcloud/) |
+| 大哥云 | 老牌中转路线；国内接入体验口碑较好，适合长期挂机 | [打开](https://clash-latest-github.affout.com/dageyun/) |
+| 龙猫云 | 偏高品质专线；预算宽松、要稳解锁时考虑 | [打开](https://clash-latest-github.affout.com/totorocloud/) |
+| 肥猫云 | 带宽与设备数相对宽松；4K 高峰更吃香 | [打开](https://clash-latest-github.affout.com/fatcatcloud/) |
 
-## 订阅设置
 
-启动软件，点击状态栏中的小猫咪软件图标，打开【主菜单】 -> 【配置】 -> 【托管配置】 -> 【管理】，如下图所示。
+## 相关阅读
 
-![ClashX Meta 配置文件管理](https://github.com/user-attachments/assets/9ad2de8e-13a8-4917-a4c1-6cbb44f38983)
+- [ClashX 停更备份](https://github.com/clash-latest/Clash/wiki/ClashX)
+- [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Sparkle（Mihomo 桌面另一选择）](https://github.com/clash-latest/Clash/wiki/Sparkle)
 
-随后在弹出的托管的配置文件窗口中，点击添加按钮，如下图所示。
 
-![ClashX Meta 托管的配置文件](https://github.com/user-attachments/assets/bd2e2a81-63cc-47b9-bb2f-d06b671670b9)
-
-在弹出的添加托管配置文件窗口中，在 Url 处输入Clash节点订阅地址，在 Config Name 处输入配置文件名称，点击确定按钮即可完成机场订阅的添加，如下图所示。
-
-![ClashX Meta 添加托管配置文件](https://github.com/user-attachments/assets/014812f2-2c49-4f06-8967-3ad7ace808a4)
-
-点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【配置】，选择刚刚添加的配置文件，如下图所示。
-
-![ClashX Meta 选择配置文件](https://github.com/user-attachments/assets/271a0b08-3d14-4f7f-873e-46609d1ef3ed)
-
-点击状态栏中的小猫咪软件图标，打开【主菜单】可以看到出站模式下有国外流量等选项，选择任意节点即可选择系统代理，如下图所示。
-
-![ClashX Meta 选择代理节点](https://github.com/user-attachments/assets/b64d44f6-cc00-4b85-81b3-e956adef2c03)
-
-### 开启系统代理
-
-点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【设置为系统代理】，即可启动软件代理，启动后【设置为系统代理】前会出现【√】如下图所示。
-
-![ClashX Meta 设置为系统代理](https://github.com/user-attachments/assets/4bdf32a7-7617-4c0f-a8ce-dc3070c5fe5b)
-
-此时状态栏小喵咪图标的颜色会变色，同时使用代理上网会显示实时速率，至此Clash节点订阅地址设置完成，即可开始科学上网了。
-
-### 出站模式
-
-点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【出站模式】，即可选择出站模式，如下图所示。
-
-![ClashX Meta 出站模式](https://github.com/user-attachments/assets/ca6f349a-bb24-482a-9d0e-0c46f1eb099c)
-
-软件一共有三种出站模式，分别是全局连接、规则判断、直接连接。
-
-- 全局连接：所有请求直接发往代理服务器
-- 规则判断：所有请求根据配置文件规则进行分流
-- 直连连接：所有请求直接发往目的地，即不使用代理
-
-全局连接可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则判断的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择 规则判断 即可。
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [ClashX Meta](https://clashxmeta.org/?utm_source=github&utm_medium=clash-latest)
 
-*ClashX Meta 官网资源最新版下载*
+*ClashX Meta · macOS*

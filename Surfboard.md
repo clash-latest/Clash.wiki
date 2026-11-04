@@ -1,96 +1,52 @@
-# Surfboard 官网资源最新版下载(2026最新)
+# Surfboard 最新版下载 | Android（Surge 配置兼容）
 
-<img alt="Surfboard 官网资源最新版下载" src="https://github.com/user-attachments/assets/a7c18e38-7ec5-4f29-b27d-1f131510d53d" />
+<img alt="Surfboard Android Surge 兼容" src="https://github.com/user-attachments/assets/a7c18e38-7ec5-4f29-b27d-1f131510d53d" />
 
-## 软件简介
+## 消歧义 + 定位
 
-Surfboard 是一款在安卓平台上极具声望的高性能网络调试工具。由于其配置格式与知名 iOS 工具 Surge 高度兼容，因此常被用户亲切地称为 Surge for Android。它不仅提供了极具现代感的可视化界面，还拥有极低的任务调度延迟，是追求稳定与审美的安卓用户之首选。
+这里的 Surfboard 是 **Android 网络调试客户端**（常被称作 Surge for Android 思路），**不是运动品牌**。  
 
-## 软件界面
+| 需求 | 建议 |
+|---|---|
+| 标准 Clash/Meta 订阅 | [Clash Meta for Android](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
+| 已有 Surge 系配置 | **Surfboard（本页）** |
+| 电脑最新 Clash | [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
 
-![Surfboard 主界面](https://github.com/user-attachments/assets/6473656d-cd57-4538-9f91-920cbdbb008d)
+![Surfboard 界面](https://github.com/user-attachments/assets/6473656d-cd57-4538-9f91-920cbdbb008d)
 
-## 官网下载
+## 下载
 
 - [Surfboard GitHub 下载](https://github.com/getsurfboard/surfboard/releases)
 - [Surfboard 官网下载](https://getsurfboard.org/surfboard-download/)
 
-## 订阅节点
+## 操作序列
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+![Surfboard 步骤 1](https://github.com/user-attachments/assets/de566276-2477-45fe-9c69-0e2222e0f2e7)
+![Surfboard 步骤 2](https://github.com/user-attachments/assets/337b5ef6-6aa6-42b3-a522-1b1cd7d398e9)
+![Surfboard 步骤 3](https://github.com/user-attachments/assets/dc1c778f-b599-438b-911f-bfffce2e8180)
+![Surfboard 步骤 4](https://github.com/user-attachments/assets/49dff5ec-76f1-4717-8c48-37819338d075)
+![Surfboard 步骤 5](https://github.com/user-attachments/assets/9b4a08e2-a83b-4ab8-a3e8-1494d52825bc)
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+## 若改用 Clash 订阅时可参考的服务
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+从 Surfboard 迁到 CMFA 时，请改用机场的 Clash 链接：
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+1. **扬帆云** — 年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 · [去看看](https://clash-latest-github.affout.com/yangfanyun/)
+2. **疾风云** — 更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 · [去看看](https://clash-latest-github.affout.com/jfcloud/)
+3. **大哥云** — 老牌中转路线；国内接入体验口碑较好，适合长期挂机 · [去看看](https://clash-latest-github.affout.com/dageyun/)
+4. **龙猫云** — 偏高品质专线；预算宽松、要稳解锁时考虑 · [去看看](https://clash-latest-github.affout.com/totorocloud/)
+5. **肥猫云** — 带宽与设备数相对宽松；4K 高峰更吃香 · [去看看](https://clash-latest-github.affout.com/fatcatcloud/)
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
 
-## 订阅设置
+## 相关阅读
 
-### 添加配置文件
+- [Clash Meta for Android](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android)
+- [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [v2rayNG](https://github.com/clash-latest/Clash/wiki/v2rayNG)
 
-获得节点服务器信息后，就可以开始添加配置文件了，点击软件主界面底部配置选项卡，如下图所示一共有四种添加方式，分别是扫描二维码导入、从文件导入、从零开始、从URL导入，一般选择从URL导入即可。
 
-![Surfboard 添加配置文件](https://github.com/user-attachments/assets/de566276-2477-45fe-9c69-0e2222e0f2e7)
-
-点击软件底部配置选项卡，点击➕号，然后选择从 URL 导入，如下图所示：
-
-![Surfboard 从URL导入](https://github.com/user-attachments/assets/337b5ef6-6aa6-42b3-a522-1b1cd7d398e9)
-
-随后在弹出的窗口中输入节点订阅地址，并点击导入，导入成功后，软件主界面底部会出现代理选项卡，如下图所示：
-
-![Surfboard 从URL导入节点订阅地址](https://github.com/user-attachments/assets/dc1c778f-b599-438b-911f-bfffce2e8180)
-
-成功导入节点订阅地址之后，点击配置选项卡，点击软件右上角的按钮如下图所示更新节点订阅地址，然后点击代理选项卡，选择任意节点即可，如下图所示：
-
-![Surfboard 选择代理节点](https://github.com/user-attachments/assets/49dff5ec-76f1-4717-8c48-37819338d075)
-
-至此通过URL导入节点成功，也是一般大部分机场推荐的方式。
-
-### 启动代理
-
-点击软件主界面底部仪表盘选显卡，可以看到右下角出现了一个播放按钮，点击播放按钮即可启动代理，如下图所示：
-
-![Surfboard 启动代理](https://github.com/user-attachments/assets/9b4a08e2-a83b-4ab8-a3e8-1494d52825bc)
-
-成功启动代理之后，仪表盘软件右下角的图标会变成计时器，即代表启动成功。
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [Surfboard](https://getsurfboard.org/?utm_source=github&utm_medium=clash-latest)
 
-*Surfboard 官网资源最新版下载*
+*Surfboard Android · 消歧义*

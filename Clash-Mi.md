@@ -1,124 +1,61 @@
-# Clash Mi 官网资源最新版下载(2026最新)
+# Clash Mi 最新版下载 | 含 iOS 的 Meta 客户端
 
-<img alt="Clash Mi 官网资源最新版下载" src="https://github.com/user-attachments/assets/6ba4c87c-7fd4-4350-b5f8-13618c7d478a" />
+<img alt="Clash Mi 最新版 iOS Meta" src="https://github.com/user-attachments/assets/6ba4c87c-7fd4-4350-b5f8-13618c7d478a" />
 
-## 软件简介
+## 平台矩阵
 
-Clash Mi 是一款基于 Mihomo (原 Clash Meta) 内核开发的开源、全平台代理客户端。它不仅继承了 Clash 强大的规则分流功能，更通过现代化的前端架构，实现了在 iOS、Android、Windows、macOS 甚至 Apple TV 上的高度一致性体验。其核心理念是简单、强大且全能，完美兼容多种主流订阅格式。
+| 平台 | Clash Mi | 本站其它推荐 |
+|---|---|---|
+| iOS / Apple TV | ✅ 强项 | — |
+| Android | ✅ | CMFA / FlClash |
+| Windows / macOS / Linux | ✅ | **优先 Clash Verge Rev** |
 
-## 软件界面
+内核同属 Mihomo 一脉，目标是「多端一致」。桌面若只装一个，clash-latest 仍建议 Verge Rev；**缺 iOS 时再上 Clash Mi**。
 
-![Clash Mi 主界面](https://github.com/user-attachments/assets/fa426bac-0220-47f5-9f81-f88e3da9c6ff)
+![Clash Mi 界面](https://github.com/user-attachments/assets/fa426bac-0220-47f5-9f81-f88e3da9c6ff)
 
-## 官网下载
+## 下载通道
 
 - [Clash Mi GitHub 下载](https://github.com/KaringX/clashmi/releases)
 - [Clash Mi 官网下载](https://clash-mi.org/clash-mi-download/)
 
-## 订阅节点
+## 图文设置
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+按截图顺序完成添加配置 → 订阅 → 节点 → 开启：
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+![Clash Mi 设置 1](https://github.com/user-attachments/assets/458cf71d-0fc8-4e9e-817a-c7219bd287d7)
+![Clash Mi 设置 2](https://github.com/user-attachments/assets/7fb7d479-3976-45d1-a1ed-2d2e5017870d)
+![Clash Mi 设置 3](https://github.com/user-attachments/assets/05d3a0cc-8846-4586-a80c-1a2efbb6f303)
+![Clash Mi 设置 4](https://github.com/user-attachments/assets/4a2ac111-d9b8-440b-b370-e091eed50bea)
+![Clash Mi 设置 5](https://github.com/user-attachments/assets/fdb42c79-44b0-41b5-a87c-dcee8a6b1e9e)
+![Clash Mi 设置 6](https://github.com/user-attachments/assets/c66f2d3a-c239-4609-b234-e87e19c539b4)
+![Clash Mi 设置 7](https://github.com/user-attachments/assets/9abc6a81-8a43-44ea-b1e1-eba43a15bf67)
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+### FAQ
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+- **和 Verge Rev 订阅能否共用？** 多数 Clash/Meta 订阅可以；以机场面板为准。  
+- **只做 iOS？** 可以只装 Mi，电脑另装 Verge Rev。  
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+## 订阅示例（iOS / 桌面通用向）
 
-## 订阅设置
+| 服务 | 一句话 | 入口 |
+|---|---|---|
+| 扬帆云 | 年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 | [打开](https://clash-latest-github.affout.com/yangfanyun/) |
+| 疾风云 | 更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 | [打开](https://clash-latest-github.affout.com/jfcloud/) |
+| 大哥云 | 老牌中转路线；国内接入体验口碑较好，适合长期挂机 | [打开](https://clash-latest-github.affout.com/dageyun/) |
+| 龙猫云 | 偏高品质专线；预算宽松、要稳解锁时考虑 | [打开](https://clash-latest-github.affout.com/totorocloud/) |
+| 肥猫云 | 带宽与设备数相对宽松；4K 高峰更吃香 | [打开](https://clash-latest-github.affout.com/fatcatcloud/) |
 
-### 添加配置文件
 
-添加配置文件一般有如下三种方式：
+## 相关阅读
 
-- 远程订阅地址
-- 扫描二维码
-- 本地配置文件
+- [Clash Verge Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash Meta for Android](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android)
+- [Karing](https://github.com/clash-latest/Clash/wiki/Karing)
 
-一般情况下，远程订阅地址（URL导入）及本地配置文件（本地文件拖拽导入）都由机场节点服务商提供。
 
-#### 远程订阅地址
-
-远程订阅地址即通过 URL 链接导入，一般的服务商都会直接提供Clash节点地址，直接复制服务商提供的节点订阅地址即可。
-
-点击界面我的配置旁边的➕图标，如下图所示。
-
-![Clash Mi 我的配置](https://github.com/user-attachments/assets/458cf71d-0fc8-4e9e-817a-c7219bd287d7)
-
-在弹出的窗口选择添加配置链接选项，如下图所示。
-
-![Clash Mi 添加配置链接](https://github.com/user-attachments/assets/7fb7d479-3976-45d1-a1ed-2d2e5017870d)
-
-在配置链接/内容处输入刚才复制的 URL 连接地址，备注处随便输入一个好记的名字即可，如下图所示。
-
-![Clash Mi 添加配置链接编辑](https://github.com/user-attachments/assets/05d3a0cc-8846-4586-a80c-1a2efbb6f303)
-
-#### 成功导入配置文件
-
-无论是远程配置文件方式导入节点，还是通过扫描二维码导入节点及本地配置文件方式导入节点，成功导入节点配置文件后如下图所示，然后点击配置文件启用该配置文件。
-
-![Clash Mi 成功导入配置文件](https://github.com/user-attachments/assets/4a2ac111-d9b8-440b-b370-e091eed50bea)
-
-### 启用代理
-
-点击主界面最右上角的按钮开启系统代理，如下图所示。
-
-![Clash Mi 开启系统代理](https://github.com/user-attachments/assets/fdb42c79-44b0-41b5-a87c-dcee8a6b1e9e)
-
-#### 选择代理节点
-
-在开启系统代理后，系统代理的规则处处默认保持规则即可，代理模式主要有以下三种：
-
-- 规则：所有请求根据配置文件规则进行分流
-- 全局：所有请求直接发往代理服务器
-- 直连：所有请求直接发往目的地，即不使用代理
-
-全局模式可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则模式的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择规则即可。
-
-在主界面代理选项处选择代理节点，如下图所示。
-
-![Clash Mi 代理](https://github.com/user-attachments/assets/c66f2d3a-c239-4609-b234-e87e19c539b4)
-
-随后在弹出的窗口选择合适的代理即可，如下图所示。
-
-![Clash Mi 选择代理节点](https://github.com/user-attachments/assets/9abc6a81-8a43-44ea-b1e1-eba43a15bf67)
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [Clash Mi](https://clash-mi.org/?utm_source=github&utm_medium=clash-latest)
 
-*Clash Mi 官网资源最新版下载*
+*Clash Mi · 多端补齐 iOS*

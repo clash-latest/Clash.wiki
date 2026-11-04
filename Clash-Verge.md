@@ -1,107 +1,67 @@
-# Clash Verge 官网资源最新版下载(2026最新)
+# Clash Verge 下载说明 | 停更后请改用 Clash Verge Rev
 
-<img alt="Clash Verge 官网资源最新版下载" src="https://github.com/user-attachments/assets/8e468262-ba8c-47df-bc11-64fa73d7ba0b" />
+<img alt="Clash Verge 停更说明 迁移 Clash Verge Rev" src="https://github.com/user-attachments/assets/8e468262-ba8c-47df-bc11-64fa73d7ba0b" />
 
-## 软件简介
+## 状态说明（请先读）
 
-Clash Verge 是一款基于 Tauri 框架开发的开源桌面客户端，支持 Windows、macOS 和 Linux。作为 Clash for Windows 停更后的热门继任者，它以更简洁的界面（基于 Vue 3）和更轻量级的资源占用受到了广大网络调试爱好者的青睐。
+Clash Verge 曾是 Tauri + Vue 3 的热门桌面壳，但**上游已停更**。继续使用旧包可能导致新协议节点不可用。  
+**clash-latest 的现行推荐：[https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)。**
 
-## 软件界面
+下面内容只作「历史界面对照 + 备份入口」，方便你把订阅迁走。
 
-![Clash Verge 主界面](https://github.com/user-attachments/assets/32136ca1-3cc1-4462-9601-2918e691c53f)
+## 迁移路径
 
-## 官网下载
+```
+旧 Clash Verge ──复制订阅 URL──► 新装 Clash Verge Rev
+                 └─或导出本地 YAML─┘
+```
+
+1. 在旧版里找到订阅 URL / 本地配置  
+2. 卸载或停用旧 Verge（避免双开抢系统代理）  
+3. 安装 Verge Rev，按[主推教程](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)导入  
+
+## 备份下载（不建议长期使用）
 
 - [Clash Verge GitHub 下载](https://clashverge.org/clash-verge-github/)
 - [Clash Verge 官网下载](https://clashverge.org/clash-verge-download/)
 
-## 订阅节点
+历史主界面备忘：
 
-1. **扬帆云**
-- **节点特色**：年付低至10元/月！高速IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/yangfanyun/)
+![Clash Verge 历史主界面](https://github.com/user-attachments/assets/32136ca1-3cc1-4462-9601-2918e691c53f)
 
-2. **疾风云**
-- **节点特色**：年付低至9元/月！便宜IPLC专线机场，晚高峰不卡，完美解锁ChatGPT及流媒体！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/jfcloud/)
+<details>
+<summary>旧版订阅操作截图（折叠）</summary>
 
-3. **大哥云**
-- **节点特色**：年付低至7元/月！5年稳定老牌机场，国内高速中转隧道，解锁流媒体及ChatGPT工具！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/dageyun/)
+![Clash Verge 旧版远程订阅](https://github.com/user-attachments/assets/212b5499-7679-45f8-979e-6357fb05191e)
 
-4. **龙猫云**
-- **节点特色**：年付低至15元/月！高品质IPLC高速专线加密隧道，解锁流媒体及ChatGPT等各类AI！
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/totorocloud/)
+![Clash Verge 旧版配置启用](https://github.com/user-attachments/assets/c9584d39-76d8-4b80-bc80-c5e2f1344de6)
 
-5. **肥猫云**
-- **节点特色**：年付低至6元/月！全专线中转隧道，高速大带宽不限设备数！高峰时段流媒体4K秒开！ 
-- **优惠购买**：[优惠购买链接](https://clash-latest-github.affout.com/fatcatcloud/)
+![Clash Verge 旧版选节点](https://github.com/user-attachments/assets/93d49692-5a7e-454d-be4e-07557dbfc191)
 
-## 订阅设置
+![Clash Verge 旧版系统代理](https://github.com/user-attachments/assets/a3b9a309-38e9-4f4b-9123-f1b3ec452607)
 
-### 复制节点订阅地址
+</details>
 
-一般主流的服务商都会直接提供Clash节点地址，直接复制服务商提供的地址即可。
+## 迁移前后都通用的订阅（Clash 系）
 
-### 导入节点订阅地址
+这些入口给出的订阅一般可直接贴进 **Clash Verge Rev**；本页不再逐步教旧版点击路径。
 
-将复制的服务商提供的节点订阅地址直接粘贴到软件中，点击软件主界面的配置，直接在配置文件链接框中粘贴，然后点击导入即可，如下图所示：
+1. **扬帆云** — 年付可压到约 10 元/月档；偏 IPLC，流媒体 / AI 场景常用 · [去看看](https://clash-latest-github.affout.com/yangfanyun/)
+2. **疾风云** — 更便宜的 IPLC 向套餐；晚高峰相对稳，ChatGPT 类站点友好 · [去看看](https://clash-latest-github.affout.com/jfcloud/)
+3. **大哥云** — 老牌中转路线；国内接入体验口碑较好，适合长期挂机 · [去看看](https://clash-latest-github.affout.com/dageyun/)
+4. **龙猫云** — 偏高品质专线；预算宽松、要稳解锁时考虑 · [去看看](https://clash-latest-github.affout.com/totorocloud/)
+5. **肥猫云** — 带宽与设备数相对宽松；4K 高峰更吃香 · [去看看](https://clash-latest-github.affout.com/fatcatcloud/)
 
-![Clash Verge 导入节点订阅地址](https://github.com/user-attachments/assets/212b5499-7679-45f8-979e-6357fb05191e)
 
-导入成功之后，界面右上角会提示 Successfully import profile. 即代表导入节点订阅地址成功，同时在配置文件链接框下面会有一个节点列表，如下图所示：
+## 相关阅读
 
-![Clash Verge 导入节点订阅地址成功提示](https://github.com/user-attachments/assets/c9584d39-76d8-4b80-bc80-c5e2f1344de6)
+- [Clash Verge Rev（请改用这个）](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev)
+- [Clash for Windows 同样已停更](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows)
+- [Clash Nyanpasu 轻量备选](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu)
 
-自此，就成功添加了一个配置文件，接下来就可以选择合适的代理节点来进项代理上网访问。
 
-### 选择节点
-
-在添加为订阅地址之后，需要选择一个代理节点使用，点击软件主界面左侧的 代理 选项卡，软件右上角代理规则处默认保持 规则 即可，代理模式主要有以下四种：
-
-- 规则：所有请求根据配置文件规则进行分流
-- 全局：所有请求直接发往代理服务器
-- 直连：所有请求直接发往目的地，即不使用代理
-- 脚本：所有请求根据脚本文件规则进行分流
-
-全局模式可能会导致国内流量也走代理访问，除了网络会变慢外，还会消耗套餐流量。规则模式的好处就是区分国内国外的流量只有在规则内的国外网站才会走代理，这样即不影响国内访问速度，又节省套餐流量，所以如果没有什么特别的需求，一般选择 规则 即可。
-
-然后在展开的节点组之中任意单击鼠标左键选择一个节点即可，如下图所示：
-
-![Clash Verge 选择代理节点](https://github.com/user-attachments/assets/93d49692-5a7e-454d-be4e-07557dbfc191)
-
-### 开启代理
-
-在选择完节点之后，就可以开启系统代理来进行科学上网了，点击软件主界面左侧的 设置 选项卡，在系统设置处找到 系统代理 选项并开启开关即可，开启状态下按钮状态为紫色，如下图所示为开启状态。
-
-![Clash Verge 开启系统代理](https://github.com/user-attachments/assets/a3b9a309-38e9-4f4b-9123-f1b3ec452607)
-
-开启系统代理后，打开浏览器，先打开一个无痕窗口（排除插件干扰）访问一下 Google 看能否正常访问。如果 Google 访问正常那说明代理配置没问题，至此就可以开始正式使用代理来进行上网了。
-
-## 更多推荐
-
-| 客户端                    | 维护状态           | 适配平台                              | 仓库 | 教程 |
-|------------------------|----------------|-----------------------------------|----|----|
-| Bettbox                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/appshubcc/Bettbox) | [查看](https://github.com/clash-latest/Clash/wiki/Bettbox) |
-| Clash for Android      | :red_circle:   | Android                           | [备份](https://download.clash.dev/clash-for-android/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Android) |
-| Clash for Windows      | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-for-windows/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-for-Windows) |
-| Clash Meta For Android | :green_circle: | Android                           | [官方](https://github.com/MetaCubeX/ClashMetaForAndroid) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Meta-For-Android) |
-| Clash Mi               | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/clashmi) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Mi) |
-| Clash Nyanpasu         | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/LibNyanpasu/clash-nyanpasu) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Nyanpasu) |
-| Clash Verge            | :red_circle:   | Win / Mac / Linux                 | [备份](https://download.clash.dev/clash-verge/) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge) |
-| Clash Verge Rev        | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/clash-verge-rev/clash-verge-rev) | [查看](https://github.com/clash-latest/Clash/wiki/Clash-Verge-Rev) |
-| ClashX                 | :red_circle:   | Mac                               | [备份](https://download.clash.dev/clashx/) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX) |
-| ClashX Meta            | :green_circle: | Mac                               | [官方](https://github.com/MetaCubeX/ClashX.Meta) | [查看](https://github.com/clash-latest/Clash/wiki/ClashX-Meta) |
-| FlClash                | :green_circle: | Win / Mac / Linux / Android       | [官方](https://github.com/chen08209/FlClash) | [查看](https://github.com/clash-latest/Clash/wiki/FlClash) |
-| Karing                 | :green_circle: | Win / Mac / Linux / iOS / Android | [官方](https://github.com/KaringX/karing) | [查看](https://github.com/clash-latest/Clash/wiki/Karing) |
-| Sparkle                | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/xishang0128/sparkle) | [查看](https://github.com/clash-latest/Clash/wiki/Sparkle) |
-| Surfboard              | :green_circle: | Android                           | [官方](https://github.com/getsurfboard/surfboard) | [查看](https://github.com/clash-latest/Clash/wiki/Surfboard) |
-| v2rayN                 | :green_circle: | Win / Mac / Linux                 | [官方](https://github.com/2dust/v2rayN) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayN) |
-| v2rayNG                | :green_circle: | Android                           | [官方](https://github.com/2dust/v2rayNG) | [查看](https://github.com/clash-latest/Clash/wiki/v2rayNG) |
-| V2rayU                 | :green_circle: | Mac                               | [官方](https://github.com/yanue/V2rayU) | [查看](https://github.com/clash-latest/Clash/wiki/V2rayU) |
-
-## 参考资源
+## 外部链接
 
 - [Clash Verge](https://clashverge.org/?utm_source=github&utm_medium=clash-latest)
 
-*Clash Verge 官网资源最新版下载*
+*归档页 · 请优先 Verge Rev*
