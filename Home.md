@@ -2,7 +2,7 @@
   <a href="https://github.com/clash-latest/Clash">
     <img width="120" height="120" alt="Clash" src="https://github.com/user-attachments/assets/89eb8f22-a41f-464c-8032-b63848df9155" />
   </a>
-  <h1>Clash Verge Rev / Clash Meta：最新客户端按设备选</h1>
+  <h1>Clash Verge Rev / Clash Meta 怎么选（按设备）</h1>
   <p>Win / Mac / Android / iOS · 维护中的往前放，停更的折到后头</p>
 </div>
 
@@ -18,9 +18,9 @@
 
 ## 什么时候不该换客户端
 
-你只是「订阅突然不能用」——先别换壳。九成是机场链接过期、套餐到期，或 YAML 被墙了。换客户端解决不了空节点。确认浏览器能打开订阅 URL，再谈搬家。
+你只是「订阅突然不能用」——先别换客户端。九成是机场链接过期、套餐到期，或 YAML 被墙了。换客户端解决不了空节点。确认浏览器能打开订阅 URL，再谈搬家。
 
-反过来：壳子半年没 Release、Issues 堆着没人回、新协议（比如某种 Reality / Hysteria 变体）导入直接红字——那就该换了，别在旧 [[Clash-for-Windows|Clash for Windows]] / [[Clash-Verge|Clash Verge]] 上耗。
+反过来：客户端半年没 Release、Issues 堆着没人回、新协议（比如某种 Reality / Hysteria 变体）导入直接红字——那就该换了，别在旧 [[Clash-for-Windows|Clash for Windows]] / [[Clash-Verge|Clash Verge]] 上耗。
 
 ## 停更名单（备份页）
 
